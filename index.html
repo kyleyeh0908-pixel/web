@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>微表情訓練器</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>微表情訓練器</h1>
+    <p class="subtitle">看影片 → 選情緒 → 立即回饋</p>
+  </header>
+
+  <main class="app">
+    <section class="panel left" aria-label="左側選項">
+      <button class="choice" data-emotion="喜悅">喜悅</button>
+      <button class="choice" data-emotion="憤怒">憤怒</button>
+      <button class="choice" data-emotion="悲傷">悲傷</button>
+    </section>
+
+    <section class="center" aria-label="影片區">
+      <div class="video-card">
+        <div class="video-meta">
+          <div class="qinfo">
+            <span id="qIndex">第 1 / 6 題</span>
+            <span id="score">分數：0</span>
+          </div>
+          <div class="hint">
+            <span id="promptText">請觀察表情，選擇最符合的情緒。</span>
+          </div>
+        </div>
+
+        <div class="video-wrap">
+          <video id="player" controls playsinline preload="metadata">
+            <source id="playerSource" src="" type="video/mp4" />
+            你的瀏覽器不支援影片播放。
+          </video>
+        </div>
+
+        <div class="controls">
+          <button id="btnReplay" class="secondary">重播</button>
+          <button id="btnNext" class="primary">下一題</button>
+        </div>
+
+        <div class="feedback" aria-live="polite">
+          <div id="feedbackLine" class="feedback-line">請先播放影片並作答。</div>
+          <div id="detailLine" class="detail-line"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel right" aria-label="右側選項">
+      <button class="choice" data-emotion="厭惡">厭惡</button>
+      <button class="choice" data-emotion="驚訝">驚訝</button>
+      <button class="choice" data-emotion="輕蔑">輕蔑</button>
+    </section>
+  </main>
+
+  <footer class="footer">
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
+ 
